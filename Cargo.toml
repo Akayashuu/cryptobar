@@ -10,21 +10,21 @@ repository = "https://github.com/Akayashuu/cryptobar"
 
 [workspace.dependencies]
 clap = { version = "4", features = ["derive", "wrap_help"] }
-etcetera = "0.10"
+etcetera = "0.11"
 rustix = { version = "1", features = ["fs", "process"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 terminal_size = "0.4"
 thiserror = "2"
-toml = "0.9"
+toml = "1.2"
 toml_edit = "0.25"
 num-traits = "0.2"
 ureq = { version = "3", default-features = false, features = ["rustls", "gzip", "json"] }
-gtk4 = { version = "0.9" }
+gtk4 = { version = "0.11" }
 # The PNG encoding of Cairo is not enabled by gtk4: the window needs it to
 # export the curve. Same version as the one gtk4 pulls in, so a single copy of
 # the library.
-cairo-rs = { version = "0.20", features = ["png"] }
+cairo-rs = { version = "0.22", features = ["png"] }
 rustix-libc-wrappers = { version = "0.1.1", features = ["process"] }
 assert_cmd = "2"
 predicates = "3"
